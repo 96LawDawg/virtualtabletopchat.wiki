@@ -6,6 +6,8 @@ The room has a menu bar with blue and white buttons (text and/or icons depending
 
 ## Game Shelf
 
+The Game Shelf is the first in a series of buttons on the blue and white menu sidebar.
+
 ### Basics
 
 When you first enter a room, you will see the Game Shelf for that room.  The Game Shelf area will be blank but all the games available in the Public Library will be shown.
@@ -44,11 +46,11 @@ At the top of the Game Shelf are various filters to limit the display to certain
 
 ## Active Game
 
-When playing a game, VTT highlights the "Active Game" (and/or play arrow) button. This is the mode used to play games. The game room is always 1600 x 1000 (or some ratio of that). The blue and white sidebar adjusts depending on the size of the screen. You can leave the active game by pressing on almost any button on the sidebar or even closing the browser. When you return to the room, the game will be in the same state it was before (unless another player changed it).
+Active Game is the second button on the menu sidebar. When playing a game, VTT highlights the "Active Game" (and/or play arrow) button. This is the mode used to play games. The game room is always 1600 x 1000 (or some ratio of that). The blue and white sidebar adjusts depending on the size of the screen. You can leave the active game by pressing on almost any button on the sidebar or even closing the browser. When you return to the room, the game will be in the same state it was before (unless another player changed it).
 
 ## The Player list
 
-The third icon on the sidebard displays the Player List. This list shows all unique player IDs of everyone that has been in the room. Your personal player name is at the top in the area labeled "Me."  Currently active, in the room, players are in bold, bright text in the area labeled "Other Players."  The non-bold player names have been in the room, but are not currently in it. A player can customize their name by clicking on the text by their default assigned name ("Guest" followed by 3 random numbers). Players can also change their color by clicking on the color icon by their name and then choosing a color in the pop-up screen that follows.  This color is displayed to everyone else in the room when the user moves the mouse or clicks/touches the screen.
+The third button on the menu sidebar displays the Player List. This list shows all unique player IDs of everyone that has been in the room. Your personal player name is at the top in the area labeled "Me."  Currently active, in the room, players are in bold, bright text in the area labeled "Other Players."  The non-bold player names have been in the room, but are not currently in it. A player can customize their name by clicking on the text by their default assigned name ("Guest" followed by 3 random numbers). Players can also change their color by clicking on the color icon by their name and then choosing a color in the pop-up screen that follows.  This color is displayed to everyone else in the room when the user moves the mouse or clicks/touches the screen.
 
 Some games display player names in the position they have chosen to "sit" in by clicking on a seat widget or other object in the game room. Having customized player names will help identify the players to one another. In other games, players type their name in to a designated space on the screen. In that case, the player name from this player list screen will not be used.
 
