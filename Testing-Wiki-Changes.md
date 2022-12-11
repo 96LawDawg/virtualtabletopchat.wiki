@@ -1,15 +1,23 @@
-To play a game, in a modern browser or newish mobile device, go to [https://virtualtabletop.io](https://virtualtabletop.io). This will create a new "room" with a random 4-digit alphanumeric code as the URL. From there, you can scroll down and choose a game from the public library and click on the "Add" button.
+## Getting Started
+
+To play a game, in a modern browser or newish mobile device, go to [https://virtualtabletop.io](https://virtualtabletop.io). This will create a new "room" with a random 4-digit alphanumeric code as the URL. You can also work in a room with a custom name that you choose yourself. To do this, just type in the first part of the URL (https://virtualtabletop.io/).  After that, just enter whatever text you want to use as the URL for your room. For example, https://virtualtabletop.io/Icons.  URL names are case sensitive.  If the room already exists, you will be taken to that existing room. If you have an existing room, you can invite others to join the room simply by giving them the complete URL (e.g. https://virtualtabletop.io/Icons).
+
+## Game Shelf
+
+### Basics
+
+When you first enter a room, you will see the Game Shelf for that room.  The Game Shelf area will be blank but all the games available in the Public Library will be shown.
+
+To play a game, click on the name of the game. A new sidebar will open with a blue and white play button for each variant in that game. Click on the play button and the game begins. At that point, you are moved out of the game shelf and into the Active Game mode. Any players that join the room once an active game is in progress will see that active game. If an active game is not in progress, other players joining the room will see the Game Shelf. Players can independently pull up and navigate the Game Shelf, even while an Active Game is in progress, without changing the view for the other players in that room.
+
+
+
 
 Alternatively, if you have an existing .vtt or .pcio file, you can upload it from the same screen using the blue "Upload files" button. For .pcio files, some of its newest features may not be incorporated into VirtualTabletop.io yet. Compatibility is something we are always working on.
 
 While everything you need to run your own games or one of the public library games (see [[Games]]) is provided by the VirtualTabletop.io website, you should know that the code is open source and available for more advanced users to download, tweak, and run their own game servers if they want.  More information about that is available in [[Internals]].
 
-## Room URLs and naming
-You can also work in a room with a custom name that you choose yourself. To do this, just type in the first part of the URL (https://virtualtabletop.io/).  After that, just enter whatever text you want to use as the URL for your room. For example, https://virtualtabletop.io/Icons.  URL names are case sensitive.  If the room already exists, you will be taken to that existing room.
 
-If you have an existing room, you can invite others to join the room simply by giving them the complete URL (e.g. https://virtualtabletop.io/Icons).
-
-Finally, if you have been given a link such as https: //virtualtabletop.io/library/Flora.vtt#VTT, you can input that by using the blue "Enter link" button.
 
 
 ## Room controls
