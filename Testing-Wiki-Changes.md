@@ -10,7 +10,7 @@ The room has a menu bar with blue and white buttons (text and/or icons depending
 
 When you first enter a room, you will see the Game Shelf for that room.  The Game Shelf area will be blank but all the games available in the Public Library will be shown.
 
-To play a game, click on the name of the game. A new sidebar will open with a blue and white play button for each variant in that game. Click on the play button and the game begins. You and all other players are moved out of the Game Shelf and into the Active Game mode. Any players that join the room once an active game is in progress will see that active game. If an active game is not in progress, other players joining the room will see the Game Shelf. Players can independently pull up and navigate the Game Shelf, even while an Active Game is in progress, without changing the view for the other players in that room.
+To play a game, click on the icon for the game. A new sidebar will open with a blue and white play button for each variant in that game. Click on the play button and the game begins. You and all other players are moved out of the Game Shelf and into the Active Game mode. Any players that join the room once an active game is in progress will see that active game. If an active game is not in progress, other players joining the room will see the Game Shelf. Players can independently pull up and navigate the Game Shelf, even while an Active Game is in progress, without changing the view for the other players in that room.
 
 ### Switching Games
 
