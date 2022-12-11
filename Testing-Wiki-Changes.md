@@ -18,6 +18,8 @@ To choose another game to play, click on the Game Shelf. Choose another game and
 
 You can add a game to your room's Game Shelf by clicking on the white star icon in the Public Library list. This will make the game easier to find in your room as it will by in your personal, curated list of games you have starred. The starred game will be moved from the Public Library to the Game Shelf. You can remove the game from your shelf and return it to the library by clicking on the yellow star icon. This will not modify or remove any saved games.
 
+You can also add a game by pressing the "Add Game" button, which opens a pop-up with 3 choices. You can upload a .vtt or .pcio game file directly. **You can enter a link (given to you by someone else) of one of their games.** Or you can save the current active game state as a new game.  **Details on how to share a link?**
+
 ### Saving Active Game
 
 At the top of the shelf is a "Save Active Game" button. A pop-up menu asks you to confirm your decision and gives you an option to include game notes. The field defaults to include the names of the current active players. The current date is automatically added.  Once you save your first game, a new category of items, In-Progress Games, is added to your game shelf. Once saved, you cannot modify the game, but you can add as many saved versions as you want. To remove a saved game, click on it and in the side bar, select the hamburger (3 lines) icon. Press Delete and then confirm your decision on the pop-up.
