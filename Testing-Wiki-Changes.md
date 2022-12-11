@@ -71,23 +71,25 @@ You can use the Escape key to exit the screens or pop-ups created by pressing on
 
 You cannot remove Public Library games. You control which games appear on your Game Shelf by the yellow star icon. And you control which games are in your In-Progress Games list by using the save and delete buttons described above.
 
-Within individual games on your Game Shelf, you have some edit options. Click on the hamburger (3-lines) icon and select Edit.  You can change any metadata about the game. Press the green Save button to save your changes or the red Discard button (and the pop-up confirmation) to discard any changes. You can also edit variant information using the blue and white Edit button next to each variant. Use the button to change the notes, language, or player count. But you also use the button to update the variant from the current room state (very useful when developing games) or to move the variant up or down in the variant list.
+### Editing
+
+Within individual games on your Game Shelf, you have some edit options. Click on the hamburger (3-lines) icon and select Edit.  You can change any metadata about the game. Press the green Save button to save your changes or the red Discard button (and the pop-up confirmation) to discard any changes. 
+
+### Working with Variants
+
+You can also edit variant information using the blue and white Edit button next to each variant. Use the button to change the notes, language, or player count. But you also use the button to update the variant from the current room state (very useful when developing games) or to move the variant up or down in the variant list.
 
 Finally, that is also where you can add a new variant. Pressing new variant will display a pop-up with three options.  You can save the current room state.  You can upload a .vtt or .pcio file. Or you can select a game and variant from the public library.
 
-See some of the previous topics above about how to add or save games for more information about this. To remove games completely, go to the Edit games menu by clicking on the chess pieces game list icon and then the "Edit" button for the game you want. Then scroll to the bottom and look for the blue "Remove" button.  This will immediately remove the game completely from your library without further prompt. It is permanently gone at that point and can only be retrieved by adding it back from the public library or a .vtt file.
-
-If you just want to remove a variant, in the Edit game menu, look for the blue "Remove variant" button that is just below the large block of white space for the variant you want to remove. Click that button and the variant will be permanently and instantly removed.
-
 ### Saving an offline copy
 
-There are two ways to do this.  If you just want to save a single game or variant, go to the Edit games menu by clicking on the chess pieces game list icon and then the "Edit" button for the game you want. To save all variants, scroll to the bottom and click the blue "Download" button. To save just one variant, click the blue "Download variant" button below the large block of white space for the variant you want to save.
+Click the hamburger (3-lines) icon.  Then click on the Download button.  You will be prompted for the file name. The file will be a .vtt file that will include all variants. Note, this button does not save the current state of the room. If you want to do that, add or update a variant with the current room state before downloading.
 
-If you want to save everything in your room exactly as it is, click on the chess pieces game list icon and then find the large plus sign in the graphical table. Mouse over it then click on the blue "Download all" button. This will create a .vttc file that has all the games in the room.  This is not a common way to save or use VTT.  Most games are saved as individual .vtt files.
+You should keep offline files of everything that is important to you. Anybody can come into your room and change or delete things.
 
 ## Troubleshooting
 
-Have you tried turning it off and on? Seriously, sometimes just refreshing the browser will fix a few simple problems. If that doesn't work, you can ask for assistance in the #help channel of our Discord server. If you have not yet joined the server, see the link in [[Guidelines for Use and Privacy Policy]].
+Have you tried turning it off and on? Seriously, sometimes just refreshing the browser will fix a few simple problems. If that doesn't work, you can ask for assistance in the #help channel of our Discord server. If you have not yet joined the server, see the link in [[Guidelines for Use and Privacy Policy]] or by using the About button in any VTT room.
 
 ## Privacy and security
 All rooms in VTT are public. Anyone can enter any room and do anything in that room that you can do. The fact that the room identifier may be known only to you will provide some protection against unwanted intrustion. However, this warning applies equally to people you have invited into your room. It is extremely easy to alter a room, or to cheat, in VTT, and there is no way to prevent it programmatically.
