@@ -14,11 +14,11 @@ To play a game, click on the icon for the game. A new sidebar will open with a b
 
 ### Switching Games
 
-To choose another game to play, click on the Game Shelf. Choose another game and press the play button. You will be prompted to confirm your choice. If you "Load New Game," all unsaved changes (see below for saving instructions) will be lost. Clicking "Resume Current Game" (or the X close button) will take you back to the Active Game without making any changes.
+To choose another game to play, click on the Game Shelf. Choose another game and press the play button. You will be prompted to confirm your choice. If you "Load New Game," all unsaved changes (see below for saving instructions) will be lost. Clicking "Resume Current Game" **(or the X close button)** will take you back to the Active Game without making any changes.
 
 ### Adding Games
 
-You can add a game to your room's Game Shelf by clicking on the white star icon in the Public Library list. This will make the game easier to find in your room as it will by in your personal, curated list of games you have starred. The starred game will be moved from the Public Library to the Game Shelf. You can remove the game from your shelf and return it to the library by clicking on the yellow star icon. This will not modify or remove any saved games.
+You can add a game to your room's Game Shelf by clicking on the white star icon in the Public Library list. This will make the game easier to find in your room as it will be in your personal, curated list of games you have starred or manually added. The starred game will be moved from the Public Library to the Game Shelf. You can remove the game from your shelf and return it to the library by clicking on the yellow star icon. This will not modify or remove any saved games.
 
 You can also add a game by pressing the "Add Game" button, which opens a pop-up with 3 choices. You can upload a .vtt or .pcio game file directly. **You can enter a link (given to you by someone else) of one of their games.** Or you can save the current active game state as a new game.  **Details on how to share a link?**
 
