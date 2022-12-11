@@ -39,8 +39,6 @@ The last section may include rules for how to play the game and instructions on 
 
 Alternatively, if you have an existing .vtt or .pcio file, you can upload it from the same screen using the blue "Upload files" button. For .pcio files, some of its newest features may not be incorporated into VirtualTabletop.io yet. Compatibility is something we are always working on.
 
-While everything you need to run your own games or one of the public library games (see [[Games]]) is provided by the VirtualTabletop.io website, you should know that the code is open source and available for more advanced users to download, tweak, and run their own game servers if they want.  More information about that is available in [[Internals]].
-
 ### Filters
 
 At the top of the Game Shelf are various filters to limit the display to certain items. Typing into the search bar will filter results based on the searched terms. Drop down menus can filter on things such as the type of VTT file, number of players, time it takes to play, languages, and game mode. The results displayed can be sorted in a number of ways, such as by name, year, or stars. By default, the type of file (dice icon) is set to Games. Other types include Tutorials and Assets. Tutorials are for game designers who want to understand how to use VTT capabilities. Assets are for game designers and include a few graphics resources. Also by default, the sort order is "by Name" of the game as it appears in VTT. The language filter includes the option to also search for "None." So for example, a filter for "de-DE" will show games that are in German whereas a filter for "de-DE + None" will show games in German and universal games with no language requirement.
@@ -93,6 +91,9 @@ You should keep offline files of everything that is important to you. Anybody ca
 
 Have you tried turning it off and on? Seriously, sometimes just refreshing the browser will fix a few simple problems. If that doesn't work, you can ask for assistance in the #help channel of our Discord server. If you have not yet joined the server, see the link in [[Guidelines for Use and Privacy Policy]] or by using the About button in any VTT room.
 
-## Privacy and security
+## Privacy, Security, and Miscellaneous
+
 All rooms in VTT are public. Anyone can enter any room and do anything in that room that you can do. The fact that the room identifier may be known only to you will provide some protection against unwanted intrustion. However, this warning applies equally to people you have invited into your room. It is extremely easy to alter a room, or to cheat, in VTT, and there is no way to prevent it programmatically.
+
+While everything you need to run your own games or one of the public library games (see [[Games]]) is provided by the VirtualTabletop.io website, you should know that the code is open source and available for more advanced users to download, tweak, and run their own game servers if they want.  More information about that is available in [[Internals]].
 
