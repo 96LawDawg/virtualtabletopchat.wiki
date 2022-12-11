@@ -80,7 +80,7 @@ Within individual games on your Game Shelf, you have some edit options. Click on
 
 You can also edit variant information using the blue and white Edit button next to each variant. Use the button to change the notes, language, or player count. But you also use the button to update the variant from the current room state (very useful when developing games) or to move the variant up or down in the variant list.
 
-Finally, that is also where you can add a new variant. Pressing new variant will display a pop-up with three options.  You can save the current room state.  You can upload a .vtt or .pcio file. Or you can select a game and variant from the public library.
+Finally, that is also where you can add a new variant. Pressing New Variant will display a pop-up with three options.  You can save the current room state.  You can upload a .vtt or .pcio file. Or you can select a game and variant from the public library to import in as a new variant.
 
 ### Saving an offline copy
 
