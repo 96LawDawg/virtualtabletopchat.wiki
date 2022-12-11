@@ -8,8 +8,19 @@ To play a game, in a modern browser or newish mobile device, go to [https://virt
 
 When you first enter a room, you will see the Game Shelf for that room.  The Game Shelf area will be blank but all the games available in the Public Library will be shown.
 
-To play a game, click on the name of the game. A new sidebar will open with a blue and white play button for each variant in that game. Click on the play button and the game begins. At that point, you are moved out of the game shelf and into the Active Game mode. Any players that join the room once an active game is in progress will see that active game. If an active game is not in progress, other players joining the room will see the Game Shelf. Players can independently pull up and navigate the Game Shelf, even while an Active Game is in progress, without changing the view for the other players in that room.
+To play a game, click on the name of the game. A new sidebar will open with a blue and white play button for each variant in that game. Click on the play button and the game begins. You and all other players are moved out of the Game Shelf and into the Active Game mode. Any players that join the room once an active game is in progress will see that active game. If an active game is not in progress, other players joining the room will see the Game Shelf. Players can independently pull up and navigate the Game Shelf, even while an Active Game is in progress, without changing the view for the other players in that room.
 
+### Switching Games
+
+To choose another game to play, click on the Game Shelf. Choose another game and press the play button. You will be prompted to confirm your choice. If you "Load New Game," all unsaved changes (see below for saving instructions) will be lost. Clicking "Resume Current Game" (or the X close button) will take you back to the Active Game without making any changes.
+
+### Stars
+
+You can add a game to your room's Game Shelf by clicking on the white star icon in the Public Library list. This will make the game easier to find in your room as it will by in your personal, curated list of games you have starred. The starred game will be moved from the Public Library to the Game Shelf. You can remove the game from your shelf and return it to the library by clicking on the yellow star icon. This will not modify or remove any saved games.
+
+### Saving Active Game
+
+At the top of the shelf is a "Save Active Game" button. A pop-up menu asks you to confirm your decision and gives you an option to include game notes. The field defaults to include the names of the current active players. The current date is automatically added.  Once you save your first game, a new category of items, In-Progress Games, is added to your game shelf. You cannot over
 
 
 
