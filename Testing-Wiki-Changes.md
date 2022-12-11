@@ -14,11 +14,9 @@ To play a game, click on the name of the game. A new sidebar will open with a bl
 
 To choose another game to play, click on the Game Shelf. Choose another game and press the play button. You will be prompted to confirm your choice. If you "Load New Game," all unsaved changes (see below for saving instructions) will be lost. Clicking "Resume Current Game" (or the X close button) will take you back to the Active Game without making any changes.
 
-### Stars
+### Adding Games
 
 You can add a game to your room's Game Shelf by clicking on the white star icon in the Public Library list. This will make the game easier to find in your room as it will by in your personal, curated list of games you have starred. The starred game will be moved from the Public Library to the Game Shelf. You can remove the game from your shelf and return it to the library by clicking on the yellow star icon. This will not modify or remove any saved games.
-
-After clicking on a game, when you view its information in the sidebar, the number of times the game as been starred across all VTT rooms is indicated by the number below the star.
 
 ### Saving Active Game
 
@@ -26,7 +24,7 @@ At the top of the shelf is a "Save Active Game" button. A pop-up menu asks you t
 
 ### Game Metadata
 
-After clicking on a game, information about it is displayed in a sidebar. The top section shows the name of the game, the library image, the number of stars (yellow indicating that it is in your Game Shelf), how long it takes to play, one of the various modes of play, and a general description of the game in a few sentences.
+After clicking on a game, information about it is displayed in a sidebar. The top section shows the name of the game, the library image, star status (yellow indicating that it is in your Game Shelf), how long it takes to play, one of the various modes of play, and a general description of the game in a few sentences. The number below the star indicates how many times this game has been starred across all VTT rooms.
 
 The next section contains information about the variants. Each variant can have its own image and description. Also displayed are the languages for that variant as well as the number of players supported. If no language information is displayed, then it is a "universal" game in the sense that it should mostly be playable to anyone, even those who cannot read or understand English.
 
