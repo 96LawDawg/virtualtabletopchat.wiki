@@ -1,6 +1,6 @@
 ## Getting Started
 
-To play a game, in a modern browser or newish mobile device, go to [https://virtualtabletop.io](https://virtualtabletop.io). This will create a new "room" with a random 4-digit alphanumeric code as the URL. You can also work in a room with a custom name that you choose yourself. To do this, just type in the first part of the URL (https://virtualtabletop.io/).  After that, just enter whatever text you want to use as the URL for your room. For example, https://virtualtabletop.io/Icons.  URL names are case sensitive.  If the room already exists, you will be taken to that existing room. If you have an existing room, you can invite others to join the room simply by giving them the complete URL (e.g. https://virtualtabletop.io/Icons).
+To play a game, in a modern browser or newish mobile device, go to [https://virtualtabletop.io](https://virtualtabletop.io). This will create a new "room" with a random 4-digit alphanumeric code as the URL. You can also work in a room with a custom name that you choose yourself. To do this, just type in the first part of the URL (https://virtualtabletop.io/).  After that, just enter whatever text you want to use as the URL for your room. For example, https://virtualtabletop.io/DemoLibrary.  URL names are case sensitive.  If the room already exists, you will be taken to that existing room. If you have an existing room, you can invite others to join the room simply by giving them the complete URL, e.g. https://virtualtabletop.io/DemoLibrary.
 
 ## Game Shelf
 
