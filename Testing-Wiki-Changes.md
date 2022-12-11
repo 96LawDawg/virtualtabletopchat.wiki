@@ -30,7 +30,7 @@ At the top of the shelf is a "Save Active Game" button. A pop-up menu asks you t
 
 After clicking on a game, information about it is displayed in a sidebar. The top section shows the name of the game, the library image, star status (yellow indicating that it is in your Game Shelf), how long it takes to play, one of the various modes of play, and a general description of the game in a few sentences. The number below the star indicates how many times this game has been starred across all VTT rooms.
 
-The next section contains information about the variants. Each variant can have its own image and description. Also displayed are the languages for that variant as well as the number of players supported. If no language information is displayed, then it is a "universal" game in the sense that it should mostly be playable to anyone, even those who cannot read or understand English.
+The next section contains information about the variants. Each variant can have its own image and description. Also displayed are the languages for that variant as well as the number of players supported. If no language information is displayed, then it is a "universal" game in the sense that it should mostly be playable by anyone, even those who cannot read or understand English.
 
 The third section may include a different image (of the game that the Public Library game is similar to). It will also contain the name of the "similar to" game, its year of publication, and when available, a link to the game's page on the boardgamegeek.com website. Other information in that section may include awards the "similar to" games has won and a link to rules for how to play the game.
 
