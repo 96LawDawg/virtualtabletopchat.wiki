@@ -18,10 +18,21 @@ To choose another game to play, click on the Game Shelf. Choose another game and
 
 You can add a game to your room's Game Shelf by clicking on the white star icon in the Public Library list. This will make the game easier to find in your room as it will by in your personal, curated list of games you have starred. The starred game will be moved from the Public Library to the Game Shelf. You can remove the game from your shelf and return it to the library by clicking on the yellow star icon. This will not modify or remove any saved games.
 
+After clicking on a game, when you view its information in the sidebar, the number of times the game as been starred across all VTT rooms is indicated by the number below the star.
+
 ### Saving Active Game
 
-At the top of the shelf is a "Save Active Game" button. A pop-up menu asks you to confirm your decision and gives you an option to include game notes. The field defaults to include the names of the current active players. The current date is automatically added.  Once you save your first game, a new category of items, In-Progress Games, is added to your game shelf. You cannot over
+At the top of the shelf is a "Save Active Game" button. A pop-up menu asks you to confirm your decision and gives you an option to include game notes. The field defaults to include the names of the current active players. The current date is automatically added.  Once you save your first game, a new category of items, In-Progress Games, is added to your game shelf. Once saved, you cannot modify the game, but you can add as many saved versions as you want. To remove a saved game, click on it and in the side bar, select the hamburger (3 lines) icon. Press Delete and then confirm your decision on the pop-up.
 
+### Game Metadata
+
+After clicking on a game, information about it is displayed in a sidebar. The top section shows the name of the game, the library image, the number of stars (yellow indicating that it is in your Game Shelf), how long it takes to play, one of the various modes of play, and a general description of the game in a few sentences.
+
+The next section contains information about the variants. Each variant can have its own image and description. Also displayed are the languages for that variant as well as the number of players supported. If no language information is displayed, then it is a "universal" game in the sense that it should mostly be playable to anyone, even those who cannot read or understand English.
+
+The third section may include a different image (of the game that the Public Library game is similar to). It will also contain the name of the "similar to" game, its year of publication, and when available, a link to the game's page on the boardgamegeek.com website. Other information in that section may include awards the "similar to" games has won and a link to rules for how to play the game.
+
+The last section may include rules for how to play the game and instructions on how to actually make the game work on VTT. Finally, there will be an attribution section listing who made the game and the source files for any artwork or other potentially copyright protected source material.
 
 
 Alternatively, if you have an existing .vtt or .pcio file, you can upload it from the same screen using the blue "Upload files" button. For .pcio files, some of its newest features may not be incorporated into VirtualTabletop.io yet. Compatibility is something we are always working on.
