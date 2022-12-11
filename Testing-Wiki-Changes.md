@@ -39,43 +39,37 @@ Alternatively, if you have an existing .vtt or .pcio file, you can upload it fro
 
 While everything you need to run your own games or one of the public library games (see [[Games]]) is provided by the VirtualTabletop.io website, you should know that the code is open source and available for more advanced users to download, tweak, and run their own game servers if they want.  More information about that is available in [[Internals]].
 
+### Filters
 
+At the top of the Game Shelf are various filters to limit the display to certain items. Typing into the search bar will filter results based on the searched terms. Drop down menus can filter on things such as the type of VTT file, number of players, time it takes to play, languages, and game mode. The results displayed can be sorted in a number of ways, such as by name, year, or stars. By default, the type of file (dice icon) is set to Games. Other types include Tutorials and Assets. Tutorials are for game designers who want to understand how to use VTT capabilities. Assets are for game designers and include a few graphics resources. Also by default, the sort order is "by Name" of the game as it appears in VTT. The language filter includes the option to also search for "None." So for example, a filter for "de-DE" will show games that are in German whereas a filter for "de-DE + None" will show games in German and universal games with no language requirement.
 
+## Active Game
 
-## Room controls
+When playing a game, VTT highlights the "Active Game" (and/or play arrow) button. This is the mode used to play games. The game room is always 1600 x 1000 (or some ratio of that). The blue and white sidebar adjusts depending on the size of the screen. You can leave the active game by pressing on any button on the sidebar or even closing the browser. When you return to the room, the game will be in the same state it was before (unless another player changed it).
 
-Once a room is loaded, you will see several icons in a blue stripe on the far left of the screen (on some devices, they may be along the bottom of the screen). Each of these is discussed below.
+## The Player list
 
-
-### Selecting a game
-
-Clicking the first icon, [[/images/game_library.png|Game List]], brings up a graphical table of the games in the room. They are sorted alphabetically. To add a new game click on the large plus sign that will be at the end of the table. From there, click "Public library," "Enter link," or "Upload files."
-
-From this screen, you can also select another game to play. Mouse over the game you want, then choose one of the variants and click on the grey box with the blue play icon. Variants are different variations of the same game (usually based on the number of players, expansion packs for the game, or language).
-
-Once you click on the blue play icon, your new game will load. All progress or changes from the previous game will be lost and the next time you go to that game, it will start from its default saved state. If you made a mistake and want to keep playing the same game, press the Escape key or click [[/images/game_library.png|Game List]] icon again.
-
-### The Player list
-
-The second icon, [[/images/players_and_settings.png|Player list]], displays the player list. This list shows all unique player IDs of everyone that has been in the room. Your personal player name is at the top in the area labeled "Me."  Currently active, in the room, players are in bold, bright text in the area labeled "Other Players."  The non-bold player names have been in the room, but are not currently in it. A player can customize their name by clicking on the text by their default assigned name ("Guest" followed by 3 random numbers). Players can also change their color by clicking on the color icon by their name and then choosing a color in the pop up screen that follows.  This color is displayed to everyone else in the room when the user moves the mouse or clicks/touches the screen.
+The third icon on the sidebard displays the Player List. This list shows all unique player IDs of everyone that has been in the room. Your personal player name is at the top in the area labeled "Me."  Currently active, in the room, players are in bold, bright text in the area labeled "Other Players."  The non-bold player names have been in the room, but are not currently in it. A player can customize their name by clicking on the text by their default assigned name ("Guest" followed by 3 random numbers). Players can also change their color by clicking on the color icon by their name and then choosing a color in the pop-up screen that follows.  This color is displayed to everyone else in the room when the user moves the mouse or clicks/touches the screen.
 
 Some games display player names in the position they have chosen to "sit" in by clicking on a seat widget or other object in the game room. Having customized player names will help identify the players to one another. In other games, players type their name in to a designated space on the screen. In that case, the player name from this player list screen will not be used.
 
-### Entering edit mode
-
-The third button, [[/images/edit_mode.png|Edit mode]], opens Edit mode. This is described further in [[Editing-JSON]].
-
-### Adding widgets
-
-The fourth button, [[/images/add_widget.png|Add widget]],allows you to add widgets to your room. This is discussed further in [[Creating-Games]].
-
-### Full-screen
-
-The fifth button, [[/images/enter_fullscreen.png|Enter Fullscreen]], puts the game into fullscreen mode. When in fullscreen mode, pressing the [[/images/exit_fullscreen.png|Exit Fullscreen]] button or hitting ESC will exit fullscreen mode. Also when you are in fullscreen mode, pressing [[/images/hide_sidebar.png|Hide sidebar]] will hide the bar containing these buttons. Note that if you hide the sidebar, the only way to exit fullscreen mode is using the ESC key.
-
 ### About
 
-The final [[/images/vtt_logo.png|Information]] button, at the bottom (or right edge) of the stripe, provides some basic information about virtualtabletop.io.
+The fourth button provides some basic information about virtualtabletop.io.
+
+### Edit mode
+
+The last large button, opens Edit mode. This is described further in [[Editing-JSON]].
+
+### Other Buttons
+
+At the other end of the sidebar are a group of smaller buttons.  The Add Widget button allows you to add a new type of object into the room. This is discussed further in [[Creating-Games]]. The Sound button controls the volume of any sounds generated by a VTT game. Very few games use sound. The Lights button is used to enter or leave dark mode. And the Fullscreen button does exactly what it implies.
+
+You can use the Escape key to exit the screens or pop-ups created by pressing on most of the menu buttons. Pressing the Escape key is generally the same as pressing the Active Game button.
+
+
+
+
 
 ## Managing games
 
